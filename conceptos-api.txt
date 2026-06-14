@@ -1,0 +1,2 @@
+Qué hace esta ruta: recibir un mensaje y contestar nuevamente el mensaje en un archivo json
+Para qué podría servir en una aplicación comunitaria: Nos sirve para recibir datos de los miembros de la comunidad , por ejemplo, solucitudes, peticiones, quejas, reclamos, felicitaciones, entre otros. 
